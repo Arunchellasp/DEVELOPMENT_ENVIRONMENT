@@ -1,0 +1,44 @@
+// raddbg 0.9.21 project file
+
+recent_file: path: "../../build/main.exe"
+recent_file: path: "../../code/swasth/swasth_main.cpp"
+recent_file: path: "../../code/swasth/swasth_ui.cpp"
+recent_file: path: "../../code/robot/endobot/endobot_core.cpp"
+recent_file: path: "../../code/swasth/swasth_thread_robot.cpp"
+recent_file: path: "../../code/robot/endobot/endobot_robot.cpp"
+recent_file: path: "../../code/os/core/win32/os_core_win32.cpp"
+recent_file: path: "../../code/robot/endobot/endobot_winch.cpp"
+recent_file: path: "../../code/swasth/swasth_core.cpp"
+recent_file: path: "../../code/base/base_arena.cpp"
+recent_file: path: "../../code/swasth/swasth_thread_serial.cpp"
+recent_file: path: "../../code/base/base_strings.cpp"
+recent_file: path: "../../code/swasth/swasth_thread_swasth.cpp"
+recent_file: path: "../../code/swasth/swasth_thread_camera.cpp"
+recent_file: path: "../../code/swasth/swasth_ui.h"
+recent_file: path: "../../code/image/image_ffmpeg.cpp"
+recent_file: path: "../../../../../../a/_work/1/s/src/vctools/crt/vcruntime/src/string/amd64/memcpy.asm"
+recent_file: path: "../../code/swasth/swasth_inspection.cpp"
+recent_file: path: "../../code/license/license_main.cpp"
+recent_file: path: "../../code/license/license_core.cpp"
+recent_file: path: "../../code/third_party/imgui-1.89.1/imgui.cpp"
+recent_file: path: "../../../../../../a/_work/1/s/src/vctools/crt/vcstartup/src/startup/exe_common.inl"
+recent_file: path: "../../utils/license.exe"
+recent_file: path: "../../code/deprecated/deprecated.cpp"
+recent_file: path: "../../code/os/core/os_core.cpp"
+recent_file: path: "../../code/base/base_platform.cpp"
+recent_file: path: "../../code/file_format/file_format_sdb.cpp"
+target:
+{
+  executable: "../../utils/license.exe"
+  working_directory: "../../utils"
+}
+target:
+{
+  executable: "../../utils/license.exe"
+  working_directory: "../../utils"
+}
+target:
+{
+  executable: "../../utils/license.exe"
+  working_directory: "../../utils"
+}
